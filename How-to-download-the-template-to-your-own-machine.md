@@ -9,4 +9,3 @@ The easiest method is to download this template as a `.zip` file and uncompress 
 To download the template, [use this link](https://github.com/sipbs-compbiol/template_bioinformatics_project/archive/refs/heads/master.zip) or click on the `Code` button, then the `Download ZIP` link at the GitHub page (see image below)
 
 ![A screenshot of this GitHub repository showing the Download ZIP link on the GitHub page](https://sipbs-compbiol.github.io/template_bioinformatics_project/assets/images/download_zip_link.png "Download ZIP link on the GitHub page")
-
